@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T13:35:49.865Z",
+  "updatedAt": "2026-11-30T15:50:04.949Z",
   "rules": {
     "requiredBands": [
       "N78",
@@ -11,6 +11,159 @@
     "yoigoAsOrange": true
   },
   "runs": [
+    {
+      "generatedAt": "2026-11-30T15:50:04.949Z",
+      "previousSnapshotAt": "2026-11-29T13:35:49.865Z",
+      "summary": {
+        "totalChanges": 0,
+        "gained": 0,
+        "lost": 0,
+        "totalBandChangeSites": 4,
+        "totalBandsAdded": 7,
+        "totalBandsRemoved": 0
+      },
+      "changes": [],
+      "bandChanges": [
+        {
+          "id": 8828,
+          "operador": "ORANGE ESPAGNE S.A.",
+          "provincia": "Salamanca",
+          "direccion": "37_37222_000250",
+          "fromDeclared": true,
+          "toDeclared": true,
+          "fromMatched": true,
+          "toMatched": true,
+          "previousBands": [
+            "N28",
+            "N78"
+          ],
+          "currentBands": [
+            "B20",
+            "G09",
+            "N28",
+            "N78"
+          ],
+          "addedBands": [
+            "B20",
+            "G09"
+          ],
+          "removedBands": [],
+          "previousCodes": [
+            "CYLR6024A"
+          ],
+          "currentCodes": [
+            "CYLR6024A"
+          ],
+          "previousLat": 41.096264,
+          "previousLon": -5.587403,
+          "currentLat": 41.096264,
+          "currentLon": -5.587403
+        },
+        {
+          "id": 8831,
+          "operador": "ORANGE ESPAGNE S.A.",
+          "provincia": "Salamanca",
+          "direccion": "37_37352_000449",
+          "fromDeclared": true,
+          "toDeclared": true,
+          "fromMatched": true,
+          "toMatched": true,
+          "previousBands": [
+            "N28",
+            "N78"
+          ],
+          "currentBands": [
+            "B20",
+            "G09",
+            "N28",
+            "N78"
+          ],
+          "addedBands": [
+            "B20",
+            "G09"
+          ],
+          "removedBands": [],
+          "previousCodes": [
+            "CYLR6027A"
+          ],
+          "currentCodes": [
+            "CYLR6027A"
+          ],
+          "previousLat": 40.891361,
+          "previousLon": -5.498939,
+          "currentLat": 40.891361,
+          "currentLon": -5.498939
+        },
+        {
+          "id": 8834,
+          "operador": "ORANGE ESPAGNE S.A.",
+          "provincia": "Salamanca",
+          "direccion": "37_37241_000266",
+          "fromDeclared": true,
+          "toDeclared": true,
+          "fromMatched": true,
+          "toMatched": true,
+          "previousBands": [
+            "N28",
+            "N78"
+          ],
+          "currentBands": [
+            "G09",
+            "N28",
+            "N78"
+          ],
+          "addedBands": [
+            "G09"
+          ],
+          "removedBands": [],
+          "previousCodes": [
+            "CYLR6030A"
+          ],
+          "currentCodes": [
+            "CYLR6030A"
+          ],
+          "previousLat": 40.889708,
+          "previousLon": -6.2101,
+          "currentLat": 40.889708,
+          "currentLon": -6.2101
+        },
+        {
+          "id": 8852,
+          "operador": "ORANGE ESPAGNE S.A.",
+          "provincia": "Salamanca",
+          "direccion": "37_37031_000533",
+          "fromDeclared": true,
+          "toDeclared": true,
+          "fromMatched": true,
+          "toMatched": true,
+          "previousBands": [
+            "N28",
+            "N78"
+          ],
+          "currentBands": [
+            "B20",
+            "G09",
+            "N28",
+            "N78"
+          ],
+          "addedBands": [
+            "B20",
+            "G09"
+          ],
+          "removedBands": [],
+          "previousCodes": [
+            "CYLR6048A"
+          ],
+          "currentCodes": [
+            "CYLR6048A"
+          ],
+          "previousLat": 41.048914,
+          "previousLon": -5.390394,
+          "currentLat": 41.048914,
+          "currentLon": -5.390394
+        }
+      ]
+    },
     {
       "generatedAt": "2026-11-29T13:35:49.865Z",
       "previousSnapshotAt": "2026-11-28T13:19:11.539Z",
@@ -154666,6 +154819,148 @@
     }
   ],
   "bandChangesLog": [
+    {
+      "generatedAt": "2026-11-30T15:50:04.949Z",
+      "id": 8828,
+      "operador": "ORANGE ESPAGNE S.A.",
+      "provincia": "Salamanca",
+      "direccion": "37_37222_000250",
+      "fromDeclared": true,
+      "toDeclared": true,
+      "fromMatched": true,
+      "toMatched": true,
+      "previousBands": [
+        "N28",
+        "N78"
+      ],
+      "currentBands": [
+        "B20",
+        "G09",
+        "N28",
+        "N78"
+      ],
+      "addedBands": [
+        "B20",
+        "G09"
+      ],
+      "removedBands": [],
+      "previousCodes": [
+        "CYLR6024A"
+      ],
+      "currentCodes": [
+        "CYLR6024A"
+      ],
+      "previousLat": 41.096264,
+      "previousLon": -5.587403,
+      "currentLat": 41.096264,
+      "currentLon": -5.587403
+    },
+    {
+      "generatedAt": "2026-11-30T15:50:04.949Z",
+      "id": 8831,
+      "operador": "ORANGE ESPAGNE S.A.",
+      "provincia": "Salamanca",
+      "direccion": "37_37352_000449",
+      "fromDeclared": true,
+      "toDeclared": true,
+      "fromMatched": true,
+      "toMatched": true,
+      "previousBands": [
+        "N28",
+        "N78"
+      ],
+      "currentBands": [
+        "B20",
+        "G09",
+        "N28",
+        "N78"
+      ],
+      "addedBands": [
+        "B20",
+        "G09"
+      ],
+      "removedBands": [],
+      "previousCodes": [
+        "CYLR6027A"
+      ],
+      "currentCodes": [
+        "CYLR6027A"
+      ],
+      "previousLat": 40.891361,
+      "previousLon": -5.498939,
+      "currentLat": 40.891361,
+      "currentLon": -5.498939
+    },
+    {
+      "generatedAt": "2026-11-30T15:50:04.949Z",
+      "id": 8834,
+      "operador": "ORANGE ESPAGNE S.A.",
+      "provincia": "Salamanca",
+      "direccion": "37_37241_000266",
+      "fromDeclared": true,
+      "toDeclared": true,
+      "fromMatched": true,
+      "toMatched": true,
+      "previousBands": [
+        "N28",
+        "N78"
+      ],
+      "currentBands": [
+        "G09",
+        "N28",
+        "N78"
+      ],
+      "addedBands": [
+        "G09"
+      ],
+      "removedBands": [],
+      "previousCodes": [
+        "CYLR6030A"
+      ],
+      "currentCodes": [
+        "CYLR6030A"
+      ],
+      "previousLat": 40.889708,
+      "previousLon": -6.2101,
+      "currentLat": 40.889708,
+      "currentLon": -6.2101
+    },
+    {
+      "generatedAt": "2026-11-30T15:50:04.949Z",
+      "id": 8852,
+      "operador": "ORANGE ESPAGNE S.A.",
+      "provincia": "Salamanca",
+      "direccion": "37_37031_000533",
+      "fromDeclared": true,
+      "toDeclared": true,
+      "fromMatched": true,
+      "toMatched": true,
+      "previousBands": [
+        "N28",
+        "N78"
+      ],
+      "currentBands": [
+        "B20",
+        "G09",
+        "N28",
+        "N78"
+      ],
+      "addedBands": [
+        "B20",
+        "G09"
+      ],
+      "removedBands": [],
+      "previousCodes": [
+        "CYLR6048A"
+      ],
+      "currentCodes": [
+        "CYLR6048A"
+      ],
+      "previousLat": 41.048914,
+      "previousLon": -5.390394,
+      "currentLat": 41.048914,
+      "currentLon": -5.390394
+    },
     {
       "generatedAt": "2026-11-28T13:19:11.539Z",
       "id": 989,
