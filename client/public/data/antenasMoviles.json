@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T13:30:45.568Z",
+  "generatedAt": "2026-12-06T13:44:52.403Z",
   "source": "https://antenasmoviles.es/v1/show",
   "totalRaw": 59554,
   "total": 59554,
@@ -303761,8 +303761,8 @@
     },
     {
       "id": 18979,
-      "lat": 43.6121,
-      "lon": -8.132125,
+      "lat": 43.612092,
+      "lon": -8.132236,
       "operator": "7",
       "codes": [
         "1501580"
