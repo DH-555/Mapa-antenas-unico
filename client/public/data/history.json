@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T19:52:37.025Z",
+  "updatedAt": "2026-12-13T19:16:56.602Z",
   "rules": {
     "requiredBands": [
       "N78",
@@ -11,6 +11,94 @@
     "yoigoAsOrange": true
   },
   "runs": [
+    {
+      "generatedAt": "2026-12-13T19:16:56.602Z",
+      "previousSnapshotAt": "2026-12-12T19:52:37.025Z",
+      "summary": {
+        "totalChanges": 1,
+        "gained": 0,
+        "lost": 1,
+        "totalBandChangeSites": 1,
+        "totalBandsAdded": 0,
+        "totalBandsRemoved": 4
+      },
+      "changes": [
+        {
+          "id": 1148,
+          "operador": "VODAFONE ESPAÑA S.A.",
+          "provincia": "Burgos",
+          "direccion": "Tórtoles de Esgueva",
+          "change": "deja_de_declarar",
+          "fromDeclared": true,
+          "toDeclared": false,
+          "previousBands": [
+            "N78",
+            "B1",
+            "B20",
+            "N28+",
+            "N28",
+            "G09"
+          ],
+          "currentBands": [
+            "B1",
+            "G09"
+          ],
+          "previousCodes": [
+            "025491",
+            "25491"
+          ],
+          "currentCodes": [
+            "025491"
+          ],
+          "previousLat": 41.814,
+          "previousLon": -4.033111,
+          "currentLat": 41.814,
+          "currentLon": -4.033111
+        }
+      ],
+      "bandChanges": [
+        {
+          "id": 1148,
+          "operador": "VODAFONE ESPAÑA S.A.",
+          "provincia": "Burgos",
+          "direccion": "Tórtoles de Esgueva",
+          "fromDeclared": true,
+          "toDeclared": false,
+          "fromMatched": true,
+          "toMatched": true,
+          "previousBands": [
+            "B1",
+            "B20",
+            "G09",
+            "N28",
+            "N28+",
+            "N78"
+          ],
+          "currentBands": [
+            "B1",
+            "G09"
+          ],
+          "addedBands": [],
+          "removedBands": [
+            "B20",
+            "N28",
+            "N28+",
+            "N78"
+          ],
+          "previousCodes": [
+            "025491",
+            "25491"
+          ],
+          "currentCodes": [
+            "025491"
+          ],
+          "previousLat": 41.814,
+          "previousLon": -4.033111,
+          "currentLat": 41.814,
+          "currentLon": -4.033111
+        }
+      ]
+    },
     {
       "generatedAt": "2026-12-12T19:52:37.025Z",
       "previousSnapshotAt": "2026-12-11T21:05:53.910Z",
@@ -155680,6 +155768,47 @@
     }
   ],
   "bandChangesLog": [
+    {
+      "generatedAt": "2026-12-13T19:16:56.602Z",
+      "id": 1148,
+      "operador": "VODAFONE ESPAÑA S.A.",
+      "provincia": "Burgos",
+      "direccion": "Tórtoles de Esgueva",
+      "fromDeclared": true,
+      "toDeclared": false,
+      "fromMatched": true,
+      "toMatched": true,
+      "previousBands": [
+        "B1",
+        "B20",
+        "G09",
+        "N28",
+        "N28+",
+        "N78"
+      ],
+      "currentBands": [
+        "B1",
+        "G09"
+      ],
+      "addedBands": [],
+      "removedBands": [
+        "B20",
+        "N28",
+        "N28+",
+        "N78"
+      ],
+      "previousCodes": [
+        "025491",
+        "25491"
+      ],
+      "currentCodes": [
+        "025491"
+      ],
+      "previousLat": 41.814,
+      "previousLon": -4.033111,
+      "currentLat": 41.814,
+      "currentLon": -4.033111
+    },
     {
       "generatedAt": "2026-12-11T21:05:53.910Z",
       "id": 6186,
