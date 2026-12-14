@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T19:16:56.602Z",
+  "updatedAt": "2026-12-14T21:15:34.654Z",
   "rules": {
     "requiredBands": [
       "N78",
@@ -11,6 +11,56 @@
     "yoigoAsOrange": true
   },
   "runs": [
+    {
+      "generatedAt": "2026-12-14T21:15:34.654Z",
+      "previousSnapshotAt": "2026-12-13T19:16:56.602Z",
+      "summary": {
+        "totalChanges": 0,
+        "gained": 0,
+        "lost": 0,
+        "totalBandChangeSites": 1,
+        "totalBandsAdded": 2,
+        "totalBandsRemoved": 0
+      },
+      "changes": [],
+      "bandChanges": [
+        {
+          "id": 8175,
+          "operador": "ORANGE ESPAGNE S.A.",
+          "provincia": "León",
+          "direccion": "24_24146_000454",
+          "fromDeclared": true,
+          "toDeclared": true,
+          "fromMatched": true,
+          "toMatched": true,
+          "previousBands": [
+            "N28",
+            "N78"
+          ],
+          "currentBands": [
+            "B20",
+            "G09",
+            "N28",
+            "N78"
+          ],
+          "addedBands": [
+            "B20",
+            "G09"
+          ],
+          "removedBands": [],
+          "previousCodes": [
+            "CYLR1414A"
+          ],
+          "currentCodes": [
+            "CYLR1414A"
+          ],
+          "previousLat": 42.156056,
+          "previousLon": -5.927917,
+          "currentLat": 42.156056,
+          "currentLon": -5.927917
+        }
+      ]
+    },
     {
       "generatedAt": "2026-12-13T19:16:56.602Z",
       "previousSnapshotAt": "2026-12-12T19:52:37.025Z",
@@ -155768,6 +155818,42 @@
     }
   ],
   "bandChangesLog": [
+    {
+      "generatedAt": "2026-12-14T21:15:34.654Z",
+      "id": 8175,
+      "operador": "ORANGE ESPAGNE S.A.",
+      "provincia": "León",
+      "direccion": "24_24146_000454",
+      "fromDeclared": true,
+      "toDeclared": true,
+      "fromMatched": true,
+      "toMatched": true,
+      "previousBands": [
+        "N28",
+        "N78"
+      ],
+      "currentBands": [
+        "B20",
+        "G09",
+        "N28",
+        "N78"
+      ],
+      "addedBands": [
+        "B20",
+        "G09"
+      ],
+      "removedBands": [],
+      "previousCodes": [
+        "CYLR1414A"
+      ],
+      "currentCodes": [
+        "CYLR1414A"
+      ],
+      "previousLat": 42.156056,
+      "previousLon": -5.927917,
+      "currentLat": 42.156056,
+      "currentLon": -5.927917
+    },
     {
       "generatedAt": "2026-12-13T19:16:56.602Z",
       "id": 1148,
