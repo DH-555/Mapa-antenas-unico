@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T10:39:59.877Z",
+  "updatedAt": "2026-12-19T10:11:27.275Z",
   "rules": {
     "requiredBands": [
       "N78",
@@ -11,6 +11,62 @@
     "yoigoAsOrange": true
   },
   "runs": [
+    {
+      "generatedAt": "2026-12-19T10:11:27.275Z",
+      "previousSnapshotAt": "2026-12-18T10:39:59.877Z",
+      "summary": {
+        "totalChanges": 0,
+        "gained": 0,
+        "lost": 0,
+        "totalBandChangeSites": 1,
+        "totalBandsAdded": 0,
+        "totalBandsRemoved": 1
+      },
+      "changes": [],
+      "bandChanges": [
+        {
+          "id": 3634,
+          "operador": "VODAFONE ESPAÑA S.A.",
+          "provincia": "Lleida",
+          "direccion": "Solsona",
+          "fromDeclared": true,
+          "toDeclared": true,
+          "fromMatched": true,
+          "toMatched": true,
+          "previousBands": [
+            "B20",
+            "B3",
+            "B8",
+            "G09",
+            "N28",
+            "N78"
+          ],
+          "currentBands": [
+            "B20",
+            "B3",
+            "G09",
+            "N28",
+            "N78"
+          ],
+          "addedBands": [],
+          "removedBands": [
+            "B8"
+          ],
+          "previousCodes": [
+            "000723",
+            "00723"
+          ],
+          "currentCodes": [
+            "000723",
+            "00723"
+          ],
+          "previousLat": 41.994931,
+          "previousLon": 1.526592,
+          "currentLat": 41.994931,
+          "currentLon": 1.526592
+        }
+      ]
+    },
     {
       "generatedAt": "2026-12-18T10:39:59.877Z",
       "previousSnapshotAt": "2026-12-17T11:05:34.501Z",
@@ -155948,6 +156004,48 @@
     }
   ],
   "bandChangesLog": [
+    {
+      "generatedAt": "2026-12-19T10:11:27.275Z",
+      "id": 3634,
+      "operador": "VODAFONE ESPAÑA S.A.",
+      "provincia": "Lleida",
+      "direccion": "Solsona",
+      "fromDeclared": true,
+      "toDeclared": true,
+      "fromMatched": true,
+      "toMatched": true,
+      "previousBands": [
+        "B20",
+        "B3",
+        "B8",
+        "G09",
+        "N28",
+        "N78"
+      ],
+      "currentBands": [
+        "B20",
+        "B3",
+        "G09",
+        "N28",
+        "N78"
+      ],
+      "addedBands": [],
+      "removedBands": [
+        "B8"
+      ],
+      "previousCodes": [
+        "000723",
+        "00723"
+      ],
+      "currentCodes": [
+        "000723",
+        "00723"
+      ],
+      "previousLat": 41.994931,
+      "previousLon": 1.526592,
+      "currentLat": 41.994931,
+      "currentLon": 1.526592
+    },
     {
       "generatedAt": "2026-12-17T11:05:34.501Z",
       "id": 1148,
