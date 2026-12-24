@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T11:40:10.619Z",
+  "updatedAt": "2026-12-24T11:45:06.782Z",
   "rules": {
     "requiredBands": [
       "N78",
@@ -11,6 +11,20 @@
     "yoigoAsOrange": true
   },
   "runs": [
+    {
+      "generatedAt": "2026-12-24T11:45:06.782Z",
+      "previousSnapshotAt": "2026-12-23T11:40:10.619Z",
+      "summary": {
+        "totalChanges": 0,
+        "gained": 0,
+        "lost": 0,
+        "totalBandChangeSites": 0,
+        "totalBandsAdded": 0,
+        "totalBandsRemoved": 0
+      },
+      "changes": [],
+      "bandChanges": []
+    },
     {
       "generatedAt": "2026-12-23T11:40:10.619Z",
       "previousSnapshotAt": "2026-12-22T11:50:42.220Z",
